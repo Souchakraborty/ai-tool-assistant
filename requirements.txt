@@ -1,0 +1,7 @@
+openai
+PyPDF2
+pillow
+torch
+torchvision
+tk
+tkscrolledframe
